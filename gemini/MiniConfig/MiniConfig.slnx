@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MiniConfig.Lib/MiniConfig.Lib.csproj" />
+  <Project Path="MiniConfig/MiniConfig.csproj" />
+</Solution>

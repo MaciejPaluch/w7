@@ -1,0 +1,15 @@
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/bin/Debug/net10.0/MiniTest.deps.json
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/bin/Debug/net10.0/MiniTest.dll
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/bin/Debug/net10.0/MiniTest.pdb
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/bin/Debug/net10.0/AuthenticationService.dll
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/bin/Debug/net10.0/AuthenticationService.pdb
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/MiniTest.csproj.AssemblyReference.cache
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/MiniTest.GeneratedMSBuildEditorConfig.editorconfig
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/MiniTest.AssemblyInfoInputs.cache
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/MiniTest.AssemblyInfo.cs
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/MiniTest.csproj.CoreCompileInputs.cache
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/MiniTest.csproj.Up2Date
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/MiniTest.dll
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/refint/MiniTest.dll
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/MiniTest.pdb
+/home/maciej/Desktop/p3/w7/MiniTest/MiniTest/obj/Debug/net10.0/ref/MiniTest.dll

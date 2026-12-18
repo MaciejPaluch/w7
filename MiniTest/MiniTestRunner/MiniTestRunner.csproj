@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\AuthenticationService.Tests\AuthenticationService.Tests.csproj" />
+      <ProjectReference Include="..\AuthenticationService\AuthenticationService.csproj" />
+      <ProjectReference Include="..\MiniTest\MiniTest.csproj" />
+    </ItemGroup>
+
+</Project>

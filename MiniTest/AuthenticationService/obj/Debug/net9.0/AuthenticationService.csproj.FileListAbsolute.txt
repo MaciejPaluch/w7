@@ -1,0 +1,11 @@
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/bin/Debug/net9.0/AuthenticationService.deps.json
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/bin/Debug/net9.0/AuthenticationService.dll
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/bin/Debug/net9.0/AuthenticationService.pdb
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/obj/Debug/net9.0/AuthenticationService.GeneratedMSBuildEditorConfig.editorconfig
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/obj/Debug/net9.0/AuthenticationService.AssemblyInfoInputs.cache
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/obj/Debug/net9.0/AuthenticationService.AssemblyInfo.cs
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/obj/Debug/net9.0/AuthenticationService.csproj.CoreCompileInputs.cache
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/obj/Debug/net9.0/AuthenticationService.dll
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/obj/Debug/net9.0/refint/AuthenticationService.dll
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/obj/Debug/net9.0/AuthenticationService.pdb
+/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService/obj/Debug/net9.0/ref/AuthenticationService.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "bKTOiUv9NhU=",
+  "success": true,
+  "projectFilePath": "/home/maciej/Desktop/p3/w7/gemini/MiniConfig/MiniConfig.Lib/MiniConfig.Lib.csproj",
+  "expectedPackageFiles": [
+    "/home/maciej/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.12/microsoft.aspnetcore.app.ref.10.0.12.nupkg.sha512"
+  ],
+  "logs": []
+}

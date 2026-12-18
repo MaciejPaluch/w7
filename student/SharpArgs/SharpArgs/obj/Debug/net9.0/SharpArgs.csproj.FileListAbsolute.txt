@@ -1,0 +1,11 @@
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/bin/Debug/net9.0/SharpArgs.deps.json
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/bin/Debug/net9.0/SharpArgs.dll
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/bin/Debug/net9.0/SharpArgs.pdb
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/obj/Debug/net9.0/SharpArgs.GeneratedMSBuildEditorConfig.editorconfig
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/obj/Debug/net9.0/SharpArgs.AssemblyInfoInputs.cache
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/obj/Debug/net9.0/SharpArgs.AssemblyInfo.cs
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/obj/Debug/net9.0/SharpArgs.csproj.CoreCompileInputs.cache
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/obj/Debug/net9.0/SharpArgs.dll
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/obj/Debug/net9.0/refint/SharpArgs.dll
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/obj/Debug/net9.0/SharpArgs.pdb
+/home/maciej/Desktop/p3/w7/student/SharpArgs/SharpArgs/obj/Debug/net9.0/ref/SharpArgs.dll

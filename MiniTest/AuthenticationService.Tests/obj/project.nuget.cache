@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Rfa1EdgLpcA=",
+  "success": true,
+  "projectFilePath": "/home/maciej/Desktop/p3/w7/MiniTest/AuthenticationService.Tests/AuthenticationService.Tests.csproj",
+  "expectedPackageFiles": [
+    "/home/maciej/.nuget/packages/castle.core/5.1.1/castle.core.5.1.1.nupkg.sha512",
+    "/home/maciej/.nuget/packages/moq/4.20.72/moq.4.20.72.nupkg.sha512",
+    "/home/maciej/.nuget/packages/system.diagnostics.eventlog/6.0.0/system.diagnostics.eventlog.6.0.0.nupkg.sha512",
+    "/home/maciej/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.12/microsoft.aspnetcore.app.ref.10.0.12.nupkg.sha512"
+  ],
+  "logs": []
+}
